@@ -1,0 +1,165 @@
+.navbar {
+  background-color: var(--white);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 900;
+  transition: transform 0.3s ease;
+}
+
+.nav-content {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  position: relative;
+}
+
+/* ===== Logo ===== */
+.logo-circle {
+  width: 80px;
+  height: 80px;
+  background-color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 4px var(--primary-yellow);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.logo-circle:hover {
+  transform: scale(1.05);
+}
+
+.logo-img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+/* ===== Nav Menu ===== */
+.nav-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  padding: 12px 18px;
+  display: block;
+  text-transform: uppercase;
+  font-size: 13px;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.nav-menu li a.active,
+.nav-menu li a:hover {
+  background-color: var(--primary-yellow);
+  color: var(--white);
+}
+
+/* ===== Search Button (Right Side) ===== */
+.search-btn {
+  background-color: var(--primary-yellow);
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.search-btn:hover {
+  background-color: var(--primary-yellow-dark);
+  transform: scale(1.1);
+}
+
+/* ===== Menu Toggle (Mobile) ===== */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle:hover {
+  color: var(--primary-yellow);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .logo-circle {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-content {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 2;
+    margin-left: auto;
+  }
+
+  .search-btn {
+    order: 1;
+    margin-left: auto;
+    margin-right: 10px;
+  }
+
+  .nav-wrapper {
+    width: 100%;
+    order: 3;
+    display: none;
+  }
+
+  .nav-wrapper.active {
+    display: block;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-menu li a {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--gray-border);
+  }
+}
+
+@media (max-width: 600px) {
+  .search-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}

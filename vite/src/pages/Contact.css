@@ -1,0 +1,147 @@
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+  padding: 4rem 8%;
+  background-color: #ffffff;
+  color: #111;
+  flex-wrap: wrap;
+}
+
+.contact-left {
+  flex: 1;
+  min-width: 320px;
+}
+
+.contact-right {
+  flex: 1;
+  min-width: 320px;
+  background: #111;
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-left h2,
+.contact-right h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.contact-right h2 {
+  color: #ffcc00;
+  text-align: center;
+}
+
+.contact-intro {
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.contact-intro span {
+  color: #ffcc00;
+  font-weight: 600;
+}
+
+.contact-details {
+  margin-bottom: 2rem;
+}
+
+.detail-item {
+  margin-bottom: 1rem;
+}
+
+.detail-item h4 {
+  color: #ffcc00;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons a {
+  color: #111;
+  font-size: 1.3rem;
+  transition: 0.3s;
+  border: 1px solid #111;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.social-icons a:hover {
+  background: #ffcc00;
+  color: #111;
+  transform: scale(1.1);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #111;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #777;
+}
+
+.contact-form button {
+  background: #ffcc00;
+  color: #111;
+  font-weight: 700;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #111;
+  color: #ffcc00;
+}
+
+/* ===== Map Section ===== */
+.map-container {
+  width: 100%;
+  height: 400px;
+  margin-top: 3rem;
+  border-top: 4px solid #ffcc00;
+  border-bottom: 4px solid #ffcc00;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-right {
+    margin-top: 2rem;
+  }
+}

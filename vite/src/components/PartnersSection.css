@@ -1,0 +1,82 @@
+.partners-section {
+  background: #fff;
+  padding: 4rem 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Section Title */
+.partners-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+  position: relative;
+  display: inline-block;
+}
+
+.partners-heading::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  width: 80px;
+  height: 3px;
+  background: #ffcc00;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* === Slider Wrapper === */
+.partners-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* === Moving Track === */
+.partners-track {
+  display: flex;
+  width: calc(250px * 10);
+  animation: scroll 25s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* === Partner Item === */
+.partner-item {
+  min-width: 250px;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-logo {
+  width: 120px;
+  height: auto;
+  filter: grayscale(100%) brightness(85%);
+  transition: all 0.3s ease;
+}
+
+.partner-logo:hover {
+  filter: grayscale(0%) brightness(100%);
+  transform: scale(1.1);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .partner-item {
+    min-width: 180px;
+  }
+  .partner-logo {
+    width: 90px;
+  }
+}

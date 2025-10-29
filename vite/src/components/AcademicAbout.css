@@ -1,0 +1,257 @@
+.academic-about {
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.about-content {
+  flex: 1;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-image {
+  flex: 1;
+  background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+  min-height: 500px;
+}
+
+.section-label {
+  display: inline-block;
+  color: var(--black);
+  padding: 0;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: var(--black);
+  line-height: 1.3;
+}
+
+p {
+  margin-bottom: 30px;
+  color: var(--text-dark);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.divider {
+  height: 3px;
+  width: 70px;
+  background: #4a76c6;
+  margin: 30px 0;
+}
+
+.read-more-btn {
+  display: inline-block;
+  padding: 10px 25px;
+  background: var(--white);
+  color: var(--black);
+  border: 2px solid var(--black);
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 14px;
+  width: fit-content;
+  margin-bottom: 40px;
+}
+
+.read-more-btn:hover {
+  background: var(--black);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Search Course Section */
+.search-container {
+  background-color: #FFEB3B;
+  border-radius: 0;
+  padding: 40px 30px;
+  width: 100%;
+  box-shadow: inset 0 10px 20px rgba(0, 0, 0, 0.05);
+  border-top: 2px solid var(--white);
+  position: relative;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.logo-search {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  border: 2px solid var(--white);
+}
+
+.logo-icon {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+}
+
+.search-heading {
+  text-align: center;
+  color: var(--text-dark);
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.search-form-course {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.input-group {
+  flex: 1;
+  min-width: 180px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  background: transparent;
+  font-size: 16px;
+  color: var(--text-dark);
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  transform: translateY(-3px);
+}
+
+.search-button button {
+  padding: 14px 25px;
+  background: transparent;
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  color: var(--text-dark);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-button button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+/* Floating Logo Animation */
+.floating-logo {
+  position: absolute;
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.8);
+  animation: floatLogo 15s infinite linear;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@keyframes floatLogo {
+  0% {
+    top: 10%;
+    left: 5%;
+    transform: rotate(0deg);
+  }
+  25% {
+    top: 15%;
+    left: 80%;
+    transform: rotate(90deg);
+  }
+  50% {
+    top: 70%;
+    left: 85%;
+    transform: rotate(180deg);
+  }
+  75% {
+    top: 65%;
+    left: 10%;
+    transform: rotate(270deg);
+  }
+  100% {
+    top: 10%;
+    left: 5%;
+    transform: rotate(360deg);
+  }
+}
+
+/* Make sure form elements are above the floating logo */
+.search-heading, .search-form-course {
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-row {
+    flex-direction: column;
+  }
+
+  .about-content {
+    padding: 40px 30px;
+  }
+
+  .about-image {
+    height: 350px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .search-form-course {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-group, .search-button {
+    width: 100%;
+  }
+
+  .search-button button {
+    width: 100%;
+  }
+}
